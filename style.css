@@ -1,0 +1,168 @@
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+/* End CSS Reset */
+
+body {
+  font-family: "Overpass", sans-serif;
+}
+
+.container {
+  background-color: hsl(216, 12%, 8%);
+  max-width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background-color: hsl(210, 29%, 14%);
+  width: 100%;
+  max-width: 43rem;
+  border-radius: 3rem;
+  padding: 4rem 3rem;
+}
+
+.star-icon {
+  background-color: hsl(216, 10%, 19%);
+  padding: 1.8rem;
+  border-radius: 6rem;
+  margin-bottom: 3rem;
+}
+
+.card_title {
+  color: hsl(0, 100%, 100%);
+  font-size: 2.8rem;
+  /* font-weight: 00; */
+  margin-bottom: 1rem;
+}
+
+.card_description {
+  color: hsl(217, 12%, 63%);
+  line-height: 2.5rem;
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.valuation {
+  margin-bottom: 3rem;
+}
+.rating-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.valu-num {
+  background-color: hsl(213, 19%, 18%);
+  color: hsl(0, 100%, 100%);
+  width: 5rem;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  &:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: hsl(216, 12%, 8%);
+    transition: 0.5s;
+  }
+}
+.valu-num-active {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(216, 12%, 8%);
+  transition: 0.5s;
+}
+
+.submit-btn {
+  width: 100%;
+  height: 5rem;
+  font-weight: 600;
+  font-size: 1.5rem;
+  letter-spacing: 0.5rem;
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(216, 12%, 8%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4rem;
+  &:hover {
+    background-color: hsl(0, 100%, 100%);
+    transition: 0.5s;
+  }
+}
+
+/* card 2 thank */
+
+.thank-you-state {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 44.7rem;
+}
+
+.thank-you_img {
+  margin-bottom: 3.5rem;
+}
+
+.result-badge {
+  background-color: hsl(213, 19%, 18%);
+  padding: 0.8rem 2.5rem;
+  border-radius: 2rem;
+  font-size: 1.5rem;
+  margin-bottom: 3.5rem;
+  .selected {
+    color: hsl(25, 68%, 45%);
+  }
+}
+
+.thank-you_title {
+  font-size: 3rem;
+  color: hsl(0, 100%, 100%);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.thank-you_description {
+  color: hsl(217, 12%, 63%);
+  display: flex;
+  text-align: center;
+  line-height: 2.5rem;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 500px) {
+  .card {
+    max-width: 90%;
+  }
+}

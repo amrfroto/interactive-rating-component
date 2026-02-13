@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Rating Component</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <main class="container">
+      <section class="card rating-state">
+        <div class="star-container">
+          <img class="star-icon" src="images/icon-star.svg" alt="star icon" />
+        </div>
+
+        <h1 class="card_title">How did we do?</h1>
+
+        <p class="card_description">
+          please let us know how we did with your support<br />
+          request . All feedback is appreciated to help us <br />
+          improve our offering!
+        </p>
+
+        <div class="valuation">
+          <ul class="rating-list">
+            <li>
+              <button type="button" class="valu-num">1</button>
+            </li>
+            <li>
+              <button type="button" class="valu-num">2</button>
+            </li>
+            <li>
+              <button type="button" class="valu-num">3</button>
+            </li>
+            <li>
+              <button type="button" class="valu-num">4</button>
+            </li>
+            <li>
+              <button type="button" class="valu-num">5</button>
+            </li>
+          </ul>
+        </div>
+
+        <button type="button" class="submit-btn">SUBMIT</button>
+      </section>
+
+      <!--card2 thank-->
+      <section class="card thank-you-state">
+        <img
+          class="thank-you_img"
+          src="./images/illustration-thank-you.svg"
+          alt="thank-you-state"
+        />
+
+        <div class="result-badge">
+          <p class="selected">
+            You selected <span id="rating-value">0</span> out of 5
+          </p>
+        </div>
+
+        <h1 class="thank-you_title">Thank you!</h1>
+
+        <p class="thank-you_description">
+          We appreciate you taking the time to give a rating.<br />
+          If you ever need more support, don’t hesitate to <br />
+          get in touch!
+        </p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
